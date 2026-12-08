@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio Acadêmico & Profissional - Yago Melo Marques</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script defer src="script.js"></script>
 </head>
 <body>
 
@@ -15,6 +15,7 @@
             <ul>
                 <li><a href="#biografia">Biografia</a></li>
                 <li><a href="#diferenciais">Diferenciais</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
                 <li><a href="#horario">Horários</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
@@ -60,6 +61,30 @@
             </div>
         </section>
 
+        <section id="habilidades" class="habilidades">
+            <h2>Minhas Habilidades</h2>
+            <p class="contador">Habilidades selecionadas:<span id="contador-habilidades">0</span></p>
+            <div class="container-habilidades">
+                <div class="card-habilidade">
+                    <h3>HTML5</h3>
+                    <button type="button" class="btn-habilidade">Adicionar</button>
+                </div>
+                <div class="card-habilidade">
+                    <h3>CSS3</h3>
+                    <button type="button" class="btn-habilidade">Adicionar</button>
+                </div>
+                <div class="card-habilidade">
+                    <h3>JavaScript</h3>
+                    <button type="button" class="btn-habilidade">Adicionar</button>
+                </div>
+                <div class="card-habilidade">
+                    <h3>Node.js</h3>
+                    <button type="button" class="btn-habilidade">Adicionar</button>
+                </div>
+            </div>
+        </section>
+
+
         <section id="horario" class="horario">
             <h2>Horário de Disponibilidade</h2>
             <table>
@@ -79,6 +104,13 @@
                     <tr><td>20:00 - 22:00</td></tr>
                 </tbody>
             </table>
+        </section>
+
+        <section id="github" class="github">
+            <h2>Dados do Meu GitHub</h2>
+            <div id="github-info">
+                Carregando informações...
+            </div>
         </section>
     </main>
 

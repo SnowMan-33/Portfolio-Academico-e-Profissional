@@ -1,4 +1,3 @@
-
 function validarContato(dados) {
   const erros = [];
 

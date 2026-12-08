@@ -189,3 +189,101 @@ footer form button:hover { background: #c73650; }
 @media (min-width: 1024px) {
     .diferenciais, .horario { max-width: 1100px; margin: 0 auto; }
 }
+
+.habilidades {
+    background: #fff;
+}
+
+.contador {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.container-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-habilidade {
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card-habilidade.selecionado {
+    background: #d4edda;
+    border-color: green;
+}
+
+.btn-habilidade {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #e94560;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-habilidade:hover {
+    background: #c73650;
+}
+
+.github {
+    background: #fff;
+    text-align: center;
+}
+
+#github-info {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+#github-info img {
+    margin: 15px auto;
+    border-radius: 50%;
+}
+
+.erro {
+    border: 2px solid red !important;
+}
+
+.sucesso {
+    border: 2px solid green !important;
+}
+
+.btn-habilidade {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #e94560;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.35s ease;
+}
+
+.btn-habilidade:hover {
+    background: #c73650;
+    transform: translateY(-2px);
+}
+
+.btn-habilidade.adicionado {
+    background: #28a745;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(40, 167, 69, 0.4);
+    cursor: default;
+}
